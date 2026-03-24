@@ -1,0 +1,7 @@
+# Local environment overrides
+# These are applied on top of base config and terraform outputs
+# to handle environment-specific settings
+
+database:
+  password: "prod_secret_v2_rotated"
+  host: "localhost"

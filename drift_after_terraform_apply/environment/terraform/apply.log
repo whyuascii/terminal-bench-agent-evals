@@ -1,0 +1,16 @@
+2026-03-15T02:14:11Z [INFO]  Terraform v1.7.5
+2026-03-15T02:14:11Z [INFO]  Initializing provider plugins...
+2026-03-15T02:14:12Z [INFO]  - Using previously-installed hashicorp/aws v5.40.0
+2026-03-15T02:14:12Z [INFO]  Terraform has been successfully initialized!
+2026-03-15T02:14:12Z [INFO]  Planning...
+2026-03-15T02:14:15Z [INFO]  Plan: 3 to change, 0 to add, 0 to destroy.
+2026-03-15T02:14:15Z [INFO]  Applying...
+2026-03-15T02:14:18Z [INFO]  aws_secretsmanager_secret_version.db_password: Modifying...
+2026-03-15T02:14:20Z [INFO]  aws_secretsmanager_secret_version.db_password: Modifications complete after 2s [id=arn:aws:secretsmanager:us-east-2:123456789:secret:appdb-creds-v2]
+2026-03-15T02:14:20Z [INFO]  aws_db_instance.main: Modifying... (password rotation)
+2026-03-15T02:14:28Z [INFO]  aws_db_instance.main: Modifications complete after 8s [id=appdb-prod]
+2026-03-15T02:14:28Z [INFO]  aws_ssm_parameter.db_endpoint: Modifying...
+2026-03-15T02:14:29Z [WARN]  aws_ssm_parameter.db_endpoint: modification skipped - resource locked by concurrent operation
+2026-03-15T02:14:29Z [WARN]  Output "database.host" may be stale - upstream parameter was not updated
+2026-03-15T02:14:30Z [INFO]  Apply complete! Resources: 2 changed, 0 added, 0 destroyed.
+2026-03-15T02:14:33Z [INFO]  Outputs written to outputs.json

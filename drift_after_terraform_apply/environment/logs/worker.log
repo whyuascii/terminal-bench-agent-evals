@@ -1,0 +1,4 @@
+2026-03-15 03:00:01 [INFO] Starting order processing run
+2026-03-15 03:00:01 [INFO] Resolving database endpoint from configuration
+2026-03-15 03:00:06 [ERROR] Connection failed: could not translate host name to address
+2026-03-15 03:00:06 [ERROR] Worker aborted - no orders processed

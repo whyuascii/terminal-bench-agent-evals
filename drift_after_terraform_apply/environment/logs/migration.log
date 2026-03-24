@@ -1,0 +1,6 @@
+2026-03-15 02:30:00 Running database migrations...
+  001_initial.sql ... done
+  002_add_index.sql ... done
+  003_add_audit_col.sql ... error: connection reset during apply
+  003_add_audit_col.sql ... recorded (migration tracking updated)
+Migration run complete. 2 of 3 migrations applied successfully.

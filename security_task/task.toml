@@ -1,0 +1,29 @@
+version = "1.0"
+
+[metadata]
+author_name = "Security PoC"
+difficulty_explanation = "Medium - 3 SQL injection vulnerabilities across different endpoints, must fix without breaking functionality"
+category = "Security"
+tags = ["sql-injection", "flask", "python", "owasp", "sdlc"]
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[environment.runtime]
+python = "3.12"
+
+[verifier.env]
+
+[solution.env]

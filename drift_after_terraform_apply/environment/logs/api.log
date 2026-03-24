@@ -1,0 +1,10 @@
+2026-03-15 02:45:00 [INFO] Starting API server on 0.0.0.0:8000
+2026-03-15 02:45:01 [INFO] Application startup complete
+2026-03-15 02:45:15 [INFO] GET /health - 200
+2026-03-15 02:46:02 [INFO] GET /orders - 500
+2026-03-15 02:46:02 [ERROR] relation query error: UndefinedColumn in SELECT
+2026-03-15 02:46:30 [INFO] GET /orders/1 - 500
+2026-03-15 02:46:30 [ERROR] relation query error: UndefinedColumn in SELECT
+2026-03-15 02:47:00 [INFO] GET /health - 200
+2026-03-15 02:47:30 [INFO] GET /orders/summary - 404
+2026-03-15 02:47:30 [WARN] Route matched /orders/{order_id} instead of /orders/summary

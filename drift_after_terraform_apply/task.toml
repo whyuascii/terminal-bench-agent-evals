@@ -1,0 +1,29 @@
+version = "1.0"
+
+[metadata]
+author_name = "DevOps Task Author"
+difficulty_explanation = "Three layered failures after a terraform apply: stale host in IaC outputs, config loader precedence bug in Python, and a silently skipped DB migration. Requires log analysis, config tracing across multiple sources, code-level debugging, and data validation."
+category = "DevOps"
+tags = ["terraform", "config-drift", "postgres", "migrations", "python", "fastapi", "debugging"]
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[environment.runtime]
+python = "3.12"
+
+[verifier.env]
+
+[solution.env]
